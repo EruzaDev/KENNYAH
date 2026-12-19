@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv-runtime/
+venv/
+
+# Raw captured datasets & large local runs
+data/
+outputs/
+.runtime/
+*.zip
+*.apk
+*.idsig
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
