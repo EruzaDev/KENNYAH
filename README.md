@@ -129,32 +129,32 @@ Full model card and loading instructions are in **[models/README.md](models/READ
 
 ```mermaid
 flowchart TD
-    subgraph SEE["1. SEE — Vision & Hand Detection (src/vision/)"]
+    subgraph SEE["1. SEE — Vision & Hand Detection"]
         CAM["Webcam / Android KennyCamera"]
-        MP["MediaPipe Hand Landmarker\n21 Landmarks + Hand Presence Gate"]
-        YOLO["YOLO11n-cls Classifier (models/best.pt)\n5 Classes: circle, open_palm, point_left, point_right, thumbs_up"]
+        MP["MediaPipe Hand Landmarker<br/>21 Landmarks + Hand Presence Gate"]
+        YOLO["YOLO11n-cls Classifier (models/best.pt)<br/>circle, open_palm, point_left, point_right, thumbs_up"]
         CAM --> MP --> YOLO
     end
 
     subgraph DECIDE["2. DECIDE — Confidence Gate & Command Mapping"]
         GATE{"Confidence >= 0.80?"}
-        MAP["Map Gesture -> Command\nthumbs_up: MOVE_FORWARD\nopen_palm: STOP\npoint_left: TURN_LEFT\npoint_right: TURN_RIGHT\ncircle: SWAY"]
+        MAP["Gesture to Command<br/>thumbs_up: MOVE_FORWARD<br/>open_palm: STOP<br/>point_left: TURN_LEFT<br/>point_right: TURN_RIGHT<br/>circle: SWAY"]
         HOLD["Ignore / Hold Safe State"]
-        YOLO --> GATE
-        GATE -- Yes --> MAP
-        GATE -- No --> HOLD
+        GATE -->|Yes| MAP
+        GATE -->|No| HOLD
     end
 
-    MAP -- "Wi-Fi HTTP POST\nhttp://192.168.4.1/api/command" --> ESP32
-
-    subgraph ACT["3. ACT — Robot Hardware (src/robot/)"]
-        ESP32["1x ESP32-WROOM-32\nWi-Fi AP: KENNY-ESP32 (192.168.4.1)"]
-        L298N["1x L298N Dual H-Bridge\n20 kHz 8-bit PWM (ENA/ENB + IN1-IN4)"]
-        MOTORS["2x DC Brushless Motors\n(Left & Right Differential Drive)"]
-        LIPO["1x 2S3P LiPo Battery Pack\n(7.4V Nominal Power)"]
+    subgraph ACT["3. ACT — Robot Hardware"]
+        ESP32["1x ESP32-WROOM-32<br/>Wi-Fi AP: KENNY-ESP32 (192.168.4.1)"]
+        L298N["1x L298N Dual H-Bridge<br/>20 kHz 8-bit PWM (ENA/ENB + IN1-IN4)"]
+        MOTORS["2x DC Brushless Motors<br/>Left & Right Differential Drive"]
+        LIPO["1x 2S3P LiPo Battery Pack<br/>7.4V Nominal Power"]
         LIPO --> L298N
         ESP32 --> L298N --> MOTORS
     end
+
+    YOLO --> GATE
+    MAP -->|"Wi-Fi HTTP POST /api/command"| ESP32
 ```
 
 ---
