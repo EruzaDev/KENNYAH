@@ -26,6 +26,7 @@
   - **Arabella N. Bayata** — [@arabyte-src](https://github.com/arabyte-src)
   - **Jasmin B. Francisco** — [@jasscs](https://github.com/jasscs)
   - **C-jay B. Avapie** — [@Itscarl25](https://github.com/Itscarl25)
+  - **Feliah Hadassah R. Salvamante** — [@pwengpwong](https://github.com/pwengpwong)
 - **Assigned Group Project Specialization:** Real-Time Hand Gesture Recognition & Wireless Robot Control using Computer Vision (`YOLO11n-cls` + MediaPipe Hand Landmarker + ESP32 Wi-Fi HTTP API)
 
 ---
