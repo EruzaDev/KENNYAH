@@ -23,10 +23,11 @@
 - **Project Title:** KENNY — Hand Gesture-Controlled Autonomous Robot (`KENNY-YOLO`)
 - **Group Members / Contributors:**
   - **John Patrick D. Panoy** — [@johnpatrick1518](https://github.com/johnpatrick1518)
-  - **Arabella N. Bayata** — [@arabyte-src](https://github.com/arabyte-src)
+  - **Arabella N. Bayta** — [@arabyte-src](https://github.com/arabyte-src)
   - **Jasmin B. Francisco** — [@jasscs](https://github.com/jasscs)
-  - **C-jay B. Avapie** — [@Itscarl25](https://github.com/Itscarl25)
+  - **Carl James D. Poopalaretnam** — [@Itscarl25](https://github.com/Itscarl25)
   - **Feliah Hadassah R. Salvamante** — [@pwengpwong](https://github.com/pwengpwong)
+  - **C-jay B. Lavapie** — [@EruzaDev](https://github.com/EruzaDev)
 - **Assigned Group Project Specialization:** Real-Time Hand Gesture Recognition & Wireless Robot Control using Computer Vision (`YOLO11n-cls` + MediaPipe Hand Landmarker + ESP32 Wi-Fi HTTP API)
 
 ---
