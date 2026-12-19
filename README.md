@@ -255,3 +255,18 @@ python3 -m src.training.training.train --config src/training/configs/gesture_cap
 | ![Training Results](results/test_2/results.png) | ![Confusion Matrix](results/test_2/confusion_matrix.png) |
 
 For full evaluation results, validation prediction grids, and demonstration evidence, see **[results/README.md](results/README.md)** and **[demonstration/README.md](demonstration/README.md)**.
+
+---
+
+## Related GitHub Repositories Used
+
+This final submission consolidates and builds upon the following team repositories developed across the project lifecycle:
+
+| Repository | Role / Contribution |
+| --- | --- |
+| [EruzaDev/KENNY-YOLO](https://github.com/EruzaDev/KENNY-YOLO) | Hand gesture recognition (`YOLO11n-cls`), MediaPipe hand gating, Kenny-YOLO Dataset Creator, FastAPI inference dashboard, Android `KennyCamera` APK, and ESP32 Wi-Fi HTTP + L298N firmware |
+| [EruzaDev/CV-FP](https://github.com/EruzaDev/CV-FP) | Computer vision prototypes (ArUco fiducial guidance, black-tape floor-ROI detection, MobileNetV3-Small classifier, and mobile CV architecture) |
+| [EruzaDev/Kenny---Automotive-self-driving-trash-can](https://github.com/EruzaDev/Kenny---Automotive-self-driving-trash-can) | Foundational KENNY autonomous robot platform and verified ESP32 + L298N motor wiring reference |
+| [EruzaDev/KENNY-NEW-API](https://github.com/EruzaDev/KENNY-NEW-API) | Robot control & telemetry backend API iteration |
+| [EruzaDev/Kenny-NEW-App](https://github.com/EruzaDev/Kenny-NEW-App) | Companion mobile/web frontend app iteration |
+
